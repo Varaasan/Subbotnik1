@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "947812710307",
+    "project_id": "subbotnik-d10aa",
+    "storage_bucket": "subbotnik-d10aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947812710307:android:746e370037acd83d968c16",
+        "android_client_info": {
+          "package_name": "com.example.subbotnik"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD86YPKh2ra_dYqk5QuC41mTmJ_W872PCI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
